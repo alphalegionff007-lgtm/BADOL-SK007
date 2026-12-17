@@ -1,20 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Gym Website Project
 
-# Run and deploy your AI Studio app
+A TypeScript and Vite web project for a gym, scaffolded with Google AI Studio. This repository contains the application source and static assets.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/b7ce362e-31a4-4ce1-b9fe-a56f3cfcc3e9
+Requires Node.js and npm. See [the example environment file](./.env.example) for the configuration used by the project. Keep any real values in an untracked local environment file.
 
-## Run Locally
+```sh
+npm ci
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open the local URL printed by Vite. Application code lives in [src/](./src/); static files live in [public/](./public/).
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+[Original Google AI Studio workspace](https://ai.studio/apps/b7ce362e-31a4-4ce1-b9fe-a56f3cfcc3e9) (may require access).
